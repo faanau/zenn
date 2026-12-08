@@ -3,7 +3,7 @@ title: "薄いページは404にせず noindex で沈める — 品質ゲート�
 emoji: "🚧"
 type: "tech"
 topics: ["seo", "astro", "品質管理", "cicd"]
-published: false
+published: true
 ---
 
 運営しているサイトの145URLを調べたら、**37本が300語未満**だった。全体の26%。
