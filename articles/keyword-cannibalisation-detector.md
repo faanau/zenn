@@ -3,7 +3,7 @@ title: "37語のスタブが2000語の記事を押さえつけていた — キ�
 emoji: "🍽️"
 type: "tech"
 topics: ["seo", "コンテンツ管理", "nodejs", "品質管理"]
-published: false
+published: true
 ---
 
 同じ語を狙うページが2つあると、検索での勝率は2倍にならない。**信号が割れて、Googierがどちらか一方を選ぶ。**
